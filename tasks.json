@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Learn Python",
+        "status": "done",
+        "deadline": "30",
+        "priority": "high"
+    },
+    {
+        "name": "Learn JS",
+        "status": "in progress",
+        "deadline": "100",
+        "priority": "medium"
+    },
+    {
+        "name": "Learn C++",
+        "status": "in progress",
+        "deadline": "10",
+        "priority": "low"
+    }
+]
